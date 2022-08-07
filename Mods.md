@@ -88,5 +88,3 @@ Each mod has it's own git branch.
  - [Xen-Warrior](https://www.moddb.com/mods/xen-warrior). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sohl1.2).
 
  - [Zombie-X](https://www.moddb.com/mods/zombie-x-10-final). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/zombie-x).
-
-Possible statuses: Ready, Stable / In Development, Unstable.
