@@ -15,6 +15,8 @@ Each mod has it's own git branch.
 
  - [Black OPS](https://www.moddb.com/mods/black-ops). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/blackops).
 
+ - [Bloody Pizza: Vendetta](https://www.runthinkshootlive.com/posts/bloody-pizza-vendetta/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/caseclosed).
+
  - [Bubblemod](http://www.bubblemod.org/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/bubblemod).
 
  - [Case Closed](https://www.moddb.com/mods/caseclosed). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/caseclosed).
