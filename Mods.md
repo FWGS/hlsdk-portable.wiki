@@ -27,6 +27,8 @@ Each mod has it's own git branch.
 
  - [Deathmatch Classic](https://store.steampowered.com/app/40/Deathmatch_Classic/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/dmc).
 
+ - [Escape from the Darkness](https://www.moddb.com/mods/escape-from-the-darkness). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/eftd).
+
  - [Half-Life: Blue Shift](https://store.steampowered.com/app/130/HalfLife_Blue_Shift/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/bshift).
 
  - [Half-Life: Echoes](https://www.moddb.com/mods/half-life-echoes). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/echoes).
