@@ -25,6 +25,8 @@ Each mod has it's own git branch.
 
  - [Crack-Life: Campaign Mode](https://www.moddb.com/mods/crack-life/downloads/crack-life-campaign-mode). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/clcampaign).
 
+ - [Deathmatch Classic](https://store.steampowered.com/app/40/Deathmatch_Classic/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/dmc).
+
  - [Half-Life: Blue Shift](https://store.steampowered.com/app/130/HalfLife_Blue_Shift/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/bshift).
 
  - [Half-Life: Echoes](https://www.moddb.com/mods/half-life-echoes). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/echoes).
