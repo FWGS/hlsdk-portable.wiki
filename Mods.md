@@ -49,4 +49,6 @@ Each mod has it's own git branch.
 
  - [Half-Secret](https://www.moddb.com/mods/half-secret). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/half-secret).
 
+ - [Night at the Office](https://www.moddb.com/mods/night-at-the-office). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/noffice).
+
 Possible statuses: Ready, Stable / In Development, Unstable.
