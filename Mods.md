@@ -35,6 +35,8 @@ Each mod has it's own git branch.
 
  - [Half-Life: Blue Shift](https://store.steampowered.com/app/130/HalfLife_Blue_Shift/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/bshift).
 
+ - [Half-Life: Decay](https://www.moddb.com/mods/half-life-decay). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/decay-pc).
+
  - [Half-Life: Echoes](https://www.moddb.com/mods/half-life-echoes). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/echoes).
 
  - Half-Life: Gravgun. In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/gravgun).
@@ -82,7 +84,7 @@ Each mod has it's own git branch.
  - [ThreeWave CTF](https://www.moddb.com/games/deathmatch-classic/downloads/threewave-ctf). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/dmc).
 
  - [Times of Troubles](https://www.moddb.com/mods/times-of-troubles). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/tot).
-
+ - [Wanted!](https://www.moddb.com/mods/wanted-the-western-mod-steam). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/wantedhl).
  - [Xen-Warrior](https://www.moddb.com/mods/xen-warrior). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sohl1.2).
 
  - [Zombie-X](https://www.moddb.com/mods/zombie-x-10-final). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/zombie-x).
