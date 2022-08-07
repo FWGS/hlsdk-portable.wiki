@@ -39,6 +39,8 @@ Each mod has it's own git branch.
 
  - [Half-Life: Opposing Force](https://store.steampowered.com/app/50/HalfLife_Opposing_Force/). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/opfor).
 
+ - [Half-Life: Top-Down](https://www.moddb.com/mods/half-life-top-down). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/hltopdown).
+
  - [Half-Life: Urbicide](https://www.moddb.com/mods/half-life-urbicide). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/hl_urbicide).
 
  - [Half-Life: Visitors](https://www.moddb.com/mods/half-life-visitors). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/visitors).
