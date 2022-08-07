@@ -55,4 +55,26 @@ Each mod has it's own git branch.
 
  - [Poke646: Vendetta](http://poke646.com/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/poke646_vendetta).
 
+ - [Rebellion](https://www.moddb.com/mods/rebellion1). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/rebellion).
+
+ - [Residual Life](https://www.moddb.com/mods/hl-residual-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/residual_point).
+
+ - [Residual Point](https://www.moddb.com/mods/hl-residual-point). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/residual_point).
+
+ - [Spirit of Half-Life 1.2](https://www.moddb.com/mods/spirit-of-half-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sohl1.2).
+
+ - [Swiss Cheese Halloween](https://www.moddb.com/mods/half-life-halloween-mod). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/halloween).
+
+ - [The Gate](https://www.moddb.com/mods/the-gate). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/thegate).
+
+ - [They Hunger: Trilogy](https://www.moddb.com/mods/they-hunger). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/theyhunger).
+
+ - [ThreeWave CTF](https://www.moddb.com/games/deathmatch-classic/downloads/threewave-ctf). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/dmc).
+
+ - [Times of Troubles](https://www.moddb.com/mods/times-of-troubles). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/tot).
+
+ - [Xen-Warrior](https://www.moddb.com/mods/xen-warrior). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sohl1.2).
+
+ - [Zombie-X](https://www.moddb.com/mods/zombie-x-10-final). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/zombie-x).
+
 Possible statuses: Ready, Stable / In Development, Unstable.
