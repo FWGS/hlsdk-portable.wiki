@@ -33,6 +33,8 @@ Each mod has it's own git branch.
 
  - [Half-Life: Echoes](https://www.moddb.com/mods/half-life-echoes). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/echoes).
 
+ - Half-Life: Gravgun. In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/gravgun).
+
  - [Half-Life: Induction](https://www.moddb.com/mods/half-life-induction). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/induction).
 
  - [Half-Life: Invasion](https://www.moddb.com/mods/half-life-induction). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/invasion).
