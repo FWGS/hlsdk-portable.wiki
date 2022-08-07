@@ -51,4 +51,8 @@ Each mod has it's own git branch.
 
  - [Night at the Office](https://www.moddb.com/mods/night-at-the-office). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/noffice).
 
+ - [Poke646](http://poke646.com/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/poke646).
+
+ - [Poke646: Vendetta](http://poke646.com/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/poke646_vendetta).
+
 Possible statuses: Ready, Stable / In Development, Unstable.
