@@ -43,7 +43,7 @@ Each mod has it's own git branch.
 
  - [Half-Life: Induction](https://www.moddb.com/mods/half-life-induction). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/induction).
 
- - [Half-Life: Invasion](https://www.moddb.com/mods/half-life-induction). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/invasion).
+ - [Half-Life: Invasion](https://www.moddb.com/mods/half-life-invasion). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/invasion).
 
  - [Half-Life: Opposing Force](https://store.steampowered.com/app/50/HalfLife_Opposing_Force/). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/opfor).
 
