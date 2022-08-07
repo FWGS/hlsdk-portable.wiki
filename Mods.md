@@ -41,6 +41,8 @@ Each mod has it's own git branch.
 
  - [Half-Life: Opposing Force](https://store.steampowered.com/app/50/HalfLife_Opposing_Force/). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/opfor).
 
+ - [Half-Life: Quest mod](https://old.cs-mapping.com.ua/forum/showthread.php?t=38030). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sci).
+
  - [Half-Life: Top-Down](https://www.moddb.com/mods/half-life-top-down). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/hltopdown).
 
  - [Half-Life: Urbicide](https://www.moddb.com/mods/half-life-urbicide). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/hl_urbicide).
@@ -62,6 +64,8 @@ Each mod has it's own git branch.
  - [Residual Life](https://www.moddb.com/mods/hl-residual-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/residual_point).
 
  - [Residual Point](https://www.moddb.com/mods/hl-residual-point). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/residual_point).
+
+ - [Sewer](https://www.moddb.com/games/half-life/addons/sewer-beta). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sewer_beta).
 
  - [Spirit of Half-Life 1.2](https://www.moddb.com/mods/spirit-of-half-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sohl1.2).
 
