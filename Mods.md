@@ -21,13 +21,17 @@ Each mod has it's own git branch.
 
  - [Cleaner's Adventures](https://www.moddb.com/mods/cleaners-adventures). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/CAd).
 
+ - [Cold Ice](https://www.moddb.com/mods/cold-ice). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/coldice).
+
  - [Crack-Life: Campaign Mode](https://www.moddb.com/mods/crack-life/downloads/crack-life-campaign-mode). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/clcampaign).
 
  - [Half-Life: Blue Shift](https://store.steampowered.com/app/130/HalfLife_Blue_Shift/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/bshift).
 
+ - [Half-Life: Echoes](https://www.moddb.com/mods/half-life-echoes). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/echoes).
+
  - [Half-Life: Opposing Force](https://store.steampowered.com/app/50/HalfLife_Opposing_Force/). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/opfor).
 
- - [Half-life: Urbicide](https://www.moddb.com/mods/half-life-urbicide). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/hl_urbicide).
+ - [Half-Life: Urbicide](https://www.moddb.com/mods/half-life-urbicide). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/hl_urbicide).
 
  - [Half-Life: Visitors](https://www.moddb.com/mods/half-life-visitors). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/visitors).
 
