@@ -1,0 +1,35 @@
+This page lists mods re-implemented, implemented or rebased on top hlsdk-portable.
+Each mod has it's own git branch.
+
+ - [Absolute Redemption](https://www.moddb.com/mods/absolute-redemption). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/redempt).
+
+ - [Adrenaline Gamer](https://www.moddb.com/mods/adrenaline-gamer). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/aghl).
+
+ - [Afraid of Monsters](https://www.moddb.com/mods/afraid-of-monsters). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/aom).
+
+ - [Afraid of Monsters: Director's Cut](https://www.moddb.com/mods/afraid-of-monsters-dc). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/aomdc).
+
+ - [Azure Sheep](https://www.moddb.com/mods/azure-sheep). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/asheep).
+
+ - [Big Lolly](https://www.moddb.com/mods/big-lolly). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/biglolly).
+
+ - [Black OPS](https://www.moddb.com/mods/black-ops). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/blackops).
+
+ - [Bubblemod](http://www.bubblemod.org/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/bubblemod).
+
+ - [Case Closed](https://www.moddb.com/mods/caseclosed). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/caseclosed).
+
+ - [Cleaner's Adventures](https://www.moddb.com/mods/cleaners-adventures). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/CAd).
+
+ - [Crack-Life: Campaign Mode](https://www.moddb.com/mods/crack-life/downloads/crack-life-campaign-mode). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/clcampaign).
+
+ - [Half-Life: Blue Shift](https://store.steampowered.com/app/130/HalfLife_Blue_Shift/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/bshift).
+
+ - [Half-Life: Opposing Force](https://store.steampowered.com/app/50/HalfLife_Opposing_Force/). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/opfor).
+
+ - [Half-life: Urbicide](https://www.moddb.com/mods/half-life-urbicide). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/hl_urbicide).
+
+ - [Half-Life: Visitors](https://www.moddb.com/mods/half-life-visitors). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/visitors).
+
+ 
+Possible statuses: Ready, Stable / In Development, Unstable.
