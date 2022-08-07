@@ -45,6 +45,8 @@ Each mod has it's own git branch.
 
  - [Half-Life: Visitors](https://www.moddb.com/mods/half-life-visitors). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/visitors).
 
+ - [Half-Screwed: Death and Rebirth](https://www.moddb.com/mods/half-screwed). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/half-screwed).
+
  - [Half-Secret](https://www.moddb.com/mods/half-secret). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/half-secret).
 
 Possible statuses: Ready, Stable / In Development, Unstable.
