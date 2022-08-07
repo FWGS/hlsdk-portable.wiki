@@ -27,6 +27,8 @@ Each mod has it's own git branch.
 
  - [Crack-Life: Campaign Mode](https://www.moddb.com/mods/crack-life/downloads/crack-life-campaign-mode). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/clcampaign).
 
+ - [Cthulhu](https://www.moddb.com/mods/cthulhu). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/cthulhu).
+
  - [Deathmatch Classic](https://store.steampowered.com/app/40/Deathmatch_Classic/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/dmc).
 
  - [Escape from the Darkness](https://www.moddb.com/mods/escape-from-the-darkness). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/eftd).
