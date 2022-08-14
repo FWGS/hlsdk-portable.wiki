@@ -7,13 +7,13 @@ Each mod has it's own git branch.
 
  - [Afraid of Monsters](https://www.moddb.com/mods/afraid-of-monsters). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/aom).
 
- - [Afraid of Monsters: Director's Cut](https://www.moddb.com/mods/afraid-of-monsters-dc). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/aomdc).
+ - [Afraid of Monsters: Director's Cut](https://www.moddb.com/mods/afraid-of-monsters-dc). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/aomdc). [Moddb](https://www.moddb.com/mods/afraid-of-monsters-dc-remod/downloads/afraid-of-monsters-directors-cut-crossplatform).
 
- - [Azure Sheep](https://www.moddb.com/mods/azure-sheep). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/asheep).
+ - [Azure Sheep](https://www.moddb.com/mods/azure-sheep). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/asheep). [Moddb](https://www.moddb.com/mods/azure-sheeporiginal-remake/downloads/azure-sheep-crossplatform).
 
  - [Big Lolly](https://www.moddb.com/mods/big-lolly). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/biglolly).
 
- - [Black OPS](https://www.moddb.com/mods/black-ops). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/blackops).
+ - [Black OPS](https://www.moddb.com/mods/black-ops). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/blackops). [Moddb](https://www.moddb.com/games/half-life/downloads/black-ops-crossplatform).
 
  - [Bloody Pizza: Vendetta](https://www.runthinkshootlive.com/posts/bloody-pizza-vendetta/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/caseclosed).
 
@@ -21,7 +21,7 @@ Each mod has it's own git branch.
 
  - [Case Closed](https://www.moddb.com/mods/caseclosed). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/caseclosed).
 
- - [Cleaner's Adventures](https://www.moddb.com/mods/cleaners-adventures). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/CAd).
+ - [Cleaner's Adventures](https://www.moddb.com/mods/cleaners-adventures). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/CAd). [Moddb](https://www.moddb.com/mods/cleaners-adventures/downloads/cleaners-adventures-crossplatform).
 
  - [Cold Ice](https://www.moddb.com/mods/cold-ice). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/coldice).
 
@@ -31,13 +31,13 @@ Each mod has it's own git branch.
 
  - [Deathmatch Classic](https://store.steampowered.com/app/40/Deathmatch_Classic/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/dmc).
 
- - [Escape from the Darkness](https://www.moddb.com/mods/escape-from-the-darkness). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/eftd).
+ - [Escape from the Darkness](https://www.moddb.com/mods/escape-from-the-darkness). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/eftd). [Moddb](https://www.moddb.com/mods/escape-from-the-darkness/downloads/escape-from-the-darkness-10-crossplatform).
 
  - [Half-Life: Blue Shift](https://store.steampowered.com/app/130/HalfLife_Blue_Shift/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/bshift).
 
  - [Half-Life: Decay](https://www.moddb.com/mods/half-life-decay). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/decay-pc).
 
- - [Half-Life: Echoes](https://www.moddb.com/mods/half-life-echoes). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/echoes).
+ - [Half-Life: Echoes](https://www.moddb.com/mods/half-life-echoes). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/echoes). [Moddb](https://www.moddb.com/mods/half-life-echoes/downloads/patchechoes-crossplatform).
 
  - Half-Life: Gravgun. In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/gravgun).
 
@@ -53,7 +53,7 @@ Each mod has it's own git branch.
 
  - [Half-Life: Urbicide](https://www.moddb.com/mods/half-life-urbicide). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/hl_urbicide).
 
- - [Half-Life: Visitors](https://www.moddb.com/mods/half-life-visitors). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/visitors).
+ - [Half-Life: Visitors](https://www.moddb.com/mods/half-life-visitors). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/visitors). [Moddb](https://www.moddb.com/mods/half-life-visitors/downloads/half-life-visitors-crossplatformwonsteam).
 
  - [Half-Screwed: Death and Rebirth](https://www.moddb.com/mods/half-screwed). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/half-screwed).
 
@@ -65,25 +65,25 @@ Each mod has it's own git branch.
 
  - [Poke646: Vendetta](http://poke646.com/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/poke646_vendetta).
 
- - [Rebellion](https://www.moddb.com/mods/rebellion1). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/rebellion).
+ - [Rebellion](https://www.moddb.com/mods/rebellion1). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/rebellion). [Moddb](https://www.moddb.com/mods/rebellion1/downloads/rebellion-10-crossplatform).
 
- - [Residual Life](https://www.moddb.com/mods/hl-residual-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/residual_point).
+ - [Residual Life](https://www.moddb.com/mods/hl-residual-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/residual_point). [Moddb](https://www.moddb.com/mods/hl-residual-life/downloads/residual-life-15-crossplatform).
 
- - [Residual Point](https://www.moddb.com/mods/hl-residual-point). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/residual_point).
+ - [Residual Point](https://www.moddb.com/mods/hl-residual-point). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/residual_point). [Moddb](https://www.moddb.com/mods/hl-residual-point/downloads/half-life-residual-point-crossplatform).
 
  - [Sewer](https://www.moddb.com/games/half-life/addons/sewer-beta). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sewer_beta).
 
- - [Spirit of Half-Life 1.2](https://www.moddb.com/mods/spirit-of-half-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sohl1.2).
+ - [Spirit of Half-Life 1.2](https://www.moddb.com/mods/spirit-of-half-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sohl1.2). [Moddb](https://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-12-crossplatform).
 
  - [Swiss Cheese Halloween](https://www.moddb.com/mods/half-life-halloween-mod). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/halloween).
 
- - [The Gate](https://www.moddb.com/mods/the-gate). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/thegate).
+ - [The Gate](https://www.moddb.com/mods/the-gate). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/thegate). [Moddb](https://www.moddb.com/mods/the-gate/downloads/half-life-the-gate-crossplatform).
 
- - [They Hunger: Trilogy](https://www.moddb.com/mods/they-hunger). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/theyhunger).
+ - [They Hunger: Trilogy](https://www.moddb.com/mods/they-hunger). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/theyhunger). [Moddb](https://www.moddb.com/mods/they-hunger/downloads/they-hunger-trilogy-crossplatform).
 
- - [ThreeWave CTF](https://www.moddb.com/games/deathmatch-classic/downloads/threewave-ctf). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/dmc).
+ - [ThreeWave CTF](https://www.moddb.com/games/deathmatch-classic/downloads/threewave-ctf). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/dmc). [Moddb](https://www.moddb.com/games/deathmatch-classic/downloads/threewave-ctf-crossplatform).
 
- - [Times of Troubles](https://www.moddb.com/mods/times-of-troubles). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/tot).
+ - [Times of Troubles](https://www.moddb.com/mods/times-of-troubles). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/tot). [Moddb](https://www.moddb.com/mods/times-of-troubles/downloads/times-of-troubles-12-crossplatform).
  - [Wanted!](https://www.moddb.com/mods/wanted-the-western-mod-steam). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/wantedhl).
  - [Xen-Warrior](https://www.moddb.com/mods/xen-warrior). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sohl1.2).
 
