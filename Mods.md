@@ -33,6 +33,8 @@ Each mod has it's own git branch.
 
  - [Escape from the Darkness](https://www.moddb.com/mods/escape-from-the-darkness). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/eftd). [Moddb](https://www.moddb.com/mods/escape-from-the-darkness/downloads/escape-from-the-darkness-10-crossplatform).
 
+ - [Half-Life: Black Guard](https://www.moddb.com/mods/half-lifeblack-guard). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/CAd).
+
  - [Half-Life: Blue Shift](https://store.steampowered.com/app/130/HalfLife_Blue_Shift/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/bshift).
 
  - [Half-Life: Decay](https://www.moddb.com/mods/half-life-decay). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/decay-pc).
