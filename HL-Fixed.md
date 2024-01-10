@@ -4,7 +4,6 @@ That's why the [hlfixed](https://github.com/FWGS/hlsdk-portable/tree/hlfixed) br
 In this branch the following bugfixes are enabled (which are disabled in `master`):
 
 - Fixed a bug when crowbar has a longer delay after the first hit.
-- Fixed a "rapid crowbar" bug when hitting corpses of killed monsters.
 - Fixed tau-cannon (gauss) charge sound sometimes not stopping after the overcharge.
 - Crowbar now plays idle animations.
 - Fixed tripmine's beam duplication on level transition.
