@@ -21,3 +21,5 @@ Additional fixes and features:
 - Security guards check for a player to avoid friendly fire. The chance barney accidentally hurts a player while aiming at the enemy is much lower.
 - Geiger sounds don't interrupt other player sounds anymore.
 - The DSP (room type) effect applied to a player gets correctly restored when loading the save.
+
+*Libraries from hlfixed and opforfixed branches used in [this assemblies](https://steamcommunity.com/sharedfiles/filedetails/?id=2564060523).*
