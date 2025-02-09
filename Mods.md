@@ -49,7 +49,7 @@ Each mod has it's own git branch.
 
  - [Half-Life: Opposing Force](https://store.steampowered.com/app/50/HalfLife_Opposing_Force/). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/opfor).
 
- - [Half-Life: Quest mod](https://old.cs-mapping.com.ua/forum/showthread.php?t=38030). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sci).
+ - [Half-Life: Quest mod](https://csm.dev/threads/half-life-the-quest-mod-isxodniki.38030/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sci).
 
  - [Half-Life: Top-Down](https://www.moddb.com/mods/half-life-top-down). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/hltopdown).
 
