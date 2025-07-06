@@ -75,6 +75,8 @@ Each mod has it's own git branch.
 
  - [Residual Point](https://www.moddb.com/mods/hl-residual-point). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/residual_point). [Moddb](https://www.moddb.com/mods/hl-residual-point/downloads/half-life-residual-point-crossplatform).
 
+ - [Rocket Crowbar 1.9](https://gamebanana.com/mods/38100). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/RockCrowbar19).
+
  - [Sewer](https://www.moddb.com/games/half-life/addons/sewer-beta). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sewer_beta).
 
  - [Spirit of Half-Life 1.2](https://www.moddb.com/mods/spirit-of-half-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sohl1.2). [Moddb](https://www.moddb.com/mods/spirit-of-half-life/downloads/spirit-of-half-life-12-crossplatform).
