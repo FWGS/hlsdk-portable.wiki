@@ -33,7 +33,7 @@ Each mod has it's own git branch.
 
  - [Deathmatch Classic](https://store.steampowered.com/app/40/Deathmatch_Classic/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/dmc).
 
- - [Delta Particles](https://www.moddb.com/mods/half-life-delta). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/delta_particles)
+ - [Delta Particles](https://www.moddb.com/mods/half-life-delta). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/delta_particles).
 
  - [Escape from the Darkness](https://www.moddb.com/mods/escape-from-the-darkness). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/eftd). [Moddb](https://www.moddb.com/mods/escape-from-the-darkness/downloads/escape-from-the-darkness-10-crossplatform).
 
