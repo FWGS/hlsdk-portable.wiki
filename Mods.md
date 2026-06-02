@@ -25,6 +25,8 @@ Each mod has it's own git branch.
 
  - [Cold Ice](https://www.moddb.com/mods/cold-ice). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/coldice).
 
+ - [Counter-Life](https://www.moddb.com/mods/counter-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/counter-life).
+
  - [Crack-Life](https://www.moddb.com/mods/crack-life/downloads/crack-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/cracklife).
 
  - [Crack-Life: Campaign Mode](https://www.moddb.com/mods/crack-life/downloads/crack-life-campaign-mode). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/clcampaign).
