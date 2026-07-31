@@ -96,7 +96,11 @@ Each mod has it's own git branch.
  - [ThreeWave CTF](https://www.moddb.com/games/deathmatch-classic/downloads/threewave-ctf). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/dmc). [Moddb](https://www.moddb.com/games/deathmatch-classic/downloads/threewave-ctf-crossplatform).
 
  - [Times of Troubles](https://www.moddb.com/mods/times-of-troubles). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/tot). [Moddb](https://www.moddb.com/mods/times-of-troubles/downloads/times-of-troubles-12-crossplatform).
+
  - [Wanted!](https://www.moddb.com/mods/wanted-the-western-mod-steam). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/wantedhl).
+
  - [Xen-Warrior](https://www.moddb.com/mods/xen-warrior). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/sohl1.2).
+
+ - [Yet another PS2 Half-Life port](https://www.moddb.com/mods/yet-another-ps2-half-life-pc-port/). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/ps2hl).
 
  - [Zombie-X](https://www.moddb.com/mods/zombie-x-10-final). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/zombie-x).
