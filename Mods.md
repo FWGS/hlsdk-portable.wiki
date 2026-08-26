@@ -29,6 +29,8 @@ Each mod has it's own git branch.
 
  - [Crack-Life](https://www.moddb.com/mods/crack-life/downloads/crack-life). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/cracklife).
 
+ - [Crack-Life Anniversary Campaign](https://www.moddb.com/mods/crack-life/downloads/crack-life-anniversary-campaign). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/CLAnniversary).
+
  - [Crack-Life: Campaign Mode](https://www.moddb.com/mods/crack-life/downloads/crack-life-campaign-mode). Ready, Stable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/clcampaign).
 
  - [Cthulhu](https://www.moddb.com/mods/cthulhu). In Development, Unstable. [Git branch](https://github.com/FWGS/hlsdk-portable/tree/cthulhu).
